@@ -13,7 +13,7 @@ Our Genome Engine was inspired by the Wellcome Sanger Institute's [Genome
 Engine](https://www.sanger.ac.uk/tool/genome-engine/), and uses some of their
 pipelines under the hood.
 
-You can learn more about the Australian Tree of Life activity
+AToL Bioinformatics is a project of the [Australian BioCommons](https://www.biocommons.org.au/). You can learn more about the Australian Tree of Life activity
 [here](https://www.biocommons.org.au/atol).
 
 ## What does the Genome Engine do?
